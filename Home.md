@@ -4,8 +4,8 @@ Welcome to the EndpointLogStreamer wiki! Please see the links below for assistan
 
 [Uninstallation](https://github.com/txhaflaire/EndpointLogStreamer/wiki/Uninstallation)
 
-[Using Privileges](https://github.com/txhaflaire/EndpointLogStreamer/wiki/Using-Privileges)
+[Using EndpointLogStreamer](https://github.com/txhaflaire/EndpointLogStreamer/wiki/Using-Privileges)
 
-[Managing Privileges](https://github.com/txhaflaire/EndpointLogStreamer/wiki/Managing-Privileges)
+[Managing EndpointLogStreamer](https://github.com/txhaflaire/EndpointLogStreamer/wiki/Managing-Privileges)
 
 [Frequently Asked Questions](https://github.com/txhaflaire/EndpointLogStreamer/wiki/Frequently-Asked-Questions)
